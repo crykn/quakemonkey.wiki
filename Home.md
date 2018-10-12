@@ -30,7 +30,7 @@ for (int i = 0; i < n; ++i) {
 
 ### An example
 
-![Delta-Snapshot Compression](https://github.com/crykn/quakemonkey/functionalty.png)
+![Delta-Snapshot Compression](https://raw.githubusercontent.com/crykn/quakemonkey/master/functionality.png)
 
 Instead of all 29 bytes of the new state a delta message is sent, consisting of a header (`11001001` <- read right to left) indicating which byte-blocks (= 4 bytes = 1 integer) have changed and the changed byte-blocks itself (in hex: `13 03 00 02`, `00 00 00 03`, `00 07 00 00`, `00 00 00 00`). In this simple example this leads to a reduction in size of around 40 %. In real-life scenarios, if your game state includes more data the reduction-rate can easily go over 95 %.
 
