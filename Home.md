@@ -37,5 +37,5 @@ Instead of all 29 bytes of the new state a delta message is sent, consisting of 
 
 ### Further reading
 
-* For the inspiration of this lib, the Quake 3 network code see [here](http://fabiensanglard.net/quake3/network.php)
+* For more on the inspiration of this lib, the Quake 3 network code, see [here](http://fabiensanglard.net/quake3/network.php)
 * For more techniques involving snapshot compression take a look at [this post](https://gafferongames.com/post/snapshot_compression/)
