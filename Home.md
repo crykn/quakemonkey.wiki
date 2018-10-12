@@ -11,7 +11,7 @@ public class GameStateMessage {
 }
 ```
 
-It is serialized via the following method:
+It is serialized via the following method (you can also use [Kryos](https://github.com/EsotericSoftware/kryo) default serializers if you don't want to build your own):
 
 ```java
 output.writeShort(msg.position.size()); // A short indicating the number of integers following
